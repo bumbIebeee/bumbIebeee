@@ -13,13 +13,13 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<details>
   &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<summary>BYI</summary>
   &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  
-  I'm not as of energetic during the winter as I am during the other seasons.
+ ❥ I'm not as of energetic during the winter as I am during the other seasons.
   
-  Keep in mind, I will still interact, But I will seem dry.
+ ❥ Keep in mind, I will still interact, But I will seem dry.
   
-  I am a minor, 20+ DNI. This is for my own safety.
+❥ I am a minor, 20+ DNI. This is for my own safety.
 
-  I will not however, Interact if you have a eyesore skin. My eyes are extremely sensitive along with the fact i have Light Sensitivity.
+❥ I will not however, Interact if you have a eyesore skin. My eyes are extremely sensitive along with the fact i have Light Sensitivity.
 
   
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</details>
@@ -30,11 +30,11 @@
   &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<summary>DNI</summary>
   &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  
 
-  DNI if you are actively in the Forsaken Fandom, I will not trust that fandom again.
+ ❥ DNI if you are actively in the Forsaken Fandom, I will not trust that fandom again.
 
-  DNI If you are over Twenty, This is for my own safety as a Minor.
+❥  DNI If you are over Twenty, This is for my own safety as a Minor.
 
-  DNI if you like TCOAAL, Psychocuties, Changed, Yarichin Bitch Club, Jinx, Alfred's Playhouse, Alien Stage, And TADC.
+❥  DNI if you like TCOAAL, Psychocuties, Changed, Yarichin Bitch Club, Jinx, Alfred's Playhouse, Alien Stage, And TADC.
 
   &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</details>
 
