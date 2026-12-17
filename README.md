@@ -11,17 +11,17 @@
 
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<details>
-  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<summary>BYI</summary>
+  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<summary>INFO ABOUT ME</summary>
   &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  
 ✄⸻⸻⸻⸻⸻⸻⸻⸻⸻
 
- ⮚ I'm not as of energetic during the winter as I am during the other seasons.
+ ⮚ I collect Bumblebee Figurines, Formula 1 Model Cars, Etc.
   
- ⮚ Keep in mind, I will still interact, But I will seem dry.
+ ⮚ I often will be offtab, Or doing something Irl.
   
-⮚ I am a minor, 20+ DNI. This is for my own safety.
+⮚ I own four cats, two under a year old and the other two are 2 years and 6 years.
 
-⮚ I will not however, Interact if you have a eyesore skin. My eyes are extremely sensitive along with the fact i have Light Sensitivity.
+⮚ I really like Transformers Bayverse and Knightverse, And Formula 1.
 
 ✄⸻⸻⸻⸻⸻⸻⸻⸻⸻
   
